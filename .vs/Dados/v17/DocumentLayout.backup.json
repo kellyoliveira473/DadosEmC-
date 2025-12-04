@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|c:\\users\\gleice53925926\\source\\repos\\kelly\\exermodificadores\\dados\\dados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|solutionrelative:dados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|c:\\users\\gleice53925926\\source\\repos\\kelly\\exermodificadores\\dados\\dados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|solutionrelative:dados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|c:\\users\\gleice53925926\\source\\repos\\kelly\\exermodificadores\\dados\\dados\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|solutionrelative:dados\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|c:\\users\\gleice53925926\\source\\repos\\kelly\\exermodificadores\\dados\\dados\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E7D0CE6-14B0-4FC5-AFB2-98B5B94425B0}|Dados\\Dados.csproj|solutionrelative:dados\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.resx",
+              "RelativeDocumentMoniker": "Dados\\Form1.resx",
+              "ToolTip": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.resx",
+              "RelativeToolTip": "Dados\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-04T00:04:21.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Dados\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.Designer.cs",
+              "RelativeToolTip": "Dados\\Form1.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIA8wHsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:04:13.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.cs",
+              "RelativeDocumentMoniker": "Dados\\Form1.cs",
+              "ToolTip": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.cs",
+              "RelativeToolTip": "Dados\\Form1.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwBAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:38:34.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.cs",
+              "RelativeDocumentMoniker": "Dados\\Form1.cs",
+              "ToolTip": "C:\\Users\\Gleice53925926\\source\\repos\\kelly\\ExerModificadores\\Dados\\Dados\\Form1.cs [Design]",
+              "RelativeToolTip": "Dados\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:34:30.787Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
